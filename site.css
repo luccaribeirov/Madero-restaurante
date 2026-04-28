@@ -1,0 +1,449 @@
+* {
+    margin: 0;
+    padding: 0;
+   
+}
+
+a{
+    color: #E6D3A3;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+a:hover{
+    opacity: 0.7;
+}
+
+.logo{
+    font-size: 24px;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+}
+
+header {
+    background-color: #6B3E2E;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 1rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+}
+
+.navbar .container-fluid {
+  background-color: #6B3E2E;
+  padding: 1rem;
+}
+
+.navbar-collapse {
+  background-color: #6B3E2E;
+}
+
+.navbar-brand {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #E6D3A3 !important;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  transition: color 0.3s ease;
+}
+
+
+.navbar-collapse {
+  background-color: #6B3E2E;
+}
+
+
+.navbar-brand:hover {
+  color: #fff !important;
+}
+
+.nav-link {
+  color: #E6D3A3 !important;
+  font-size: 1rem;
+  font-weight: 500;
+  margin: 0 8px;
+  transition: all 0.3s ease;
+  position: relative;
+}
+.nav-link:hover {
+  color: #fff !important;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: #E6D3A3;
+  
+}
+
+ .nav-link:hover::after {
+  width: 100%;
+}
+
+.navbar-toggler {
+  border-color: #E6D3A3 !important;
+}
+
+
+
+body {
+    background: url('Restaurante Madero.png') no-repeat center center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+
+iframe {
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+  margin: 30px 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.nav-list{
+    list-style: none;
+    display: flex;
+}
+
+.nav-list li{
+    letter-spacing: 3px;
+    margin-left: 32px;
+}
+
+
+#localizacao{
+    font-family: Arial, Helvetica, sans-serif;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   min-height: 100vh;
+   background: transparent;
+
+}
+
+.central-div{
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #f0f0f0; ;
+    flex-direction: column;
+    padding: 60px 40px;
+    text-align: center;
+
+}
+
+.central-div h2{
+   font-size: 2.5rem;
+   margin-bottom: 20px;
+ color: #111;
+ text-align: center;
+}
+
+.central-div p{
+    max-width: 500px;
+    font-size: 1.1rem;
+    color: #333;
+    line-height: 1.6;
+ text-align: center;
+}
+
+.folha {
+  width: min(760px, 100%);
+  min-height: 100vh;
+  background: #f0f0f0;
+  border-left: 4px solid #111;
+  border-right: 4px solid #111;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 48px;
+  box-sizing: border-box;
+  position: relative;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.12);
+}
+
+iframe{
+    align-content: center;
+}
+
+.nos{
+    font-family: Arial, Helvetica, sans-serif;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   min-height: 100vh;
+   text-align: center;
+   background: transparent;
+}
+
+.central-div2{
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #f0f0f0; ;
+    flex-direction: column;
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.central-div2 h2{
+   font-size: 2.5rem;
+   margin-bottom: 20px;
+ color: #111;
+ text-align: center;
+}
+
+.central-div2 p{
+    max-width: 500px;
+    font-size: 1.1rem;
+    color: #333;
+    line-height: 1.6;
+ text-align: center;
+}
+
+
+.folhanos {
+  width: min(760px,100%);
+  min-height: 100vh;
+  background: #f0f0f0;
+  border-left: 4px solid #111;
+  border-right: 4px solid #111;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 48px;
+  box-sizing: border-box;
+  position: relative;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.12);
+  margin: 0 auto;
+}
+
+.cardapio {
+ font-family: Arial, Helvetica, sans-serif;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   min-height: 100vh;
+   text-align: center;
+}
+
+.central-div3{
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #f0f0f0; ;
+    flex-direction: column;
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.central-div3 h2{
+    font-size: 2.5rem;
+   margin-bottom: 20px;
+ color: #111;
+ text-align: center;
+}
+
+.central-div3 p{
+    max-width: 500px;
+    font-size: 1.1rem;
+    color: #333;
+    line-height: 1.6;
+ text-align: center;
+}
+
+.folhacardapio{ 
+      width: min(760px,100%);
+  min-height: 100vh;
+  background: #f0f0f0;
+  border-left: 4px solid #111;
+  border-right: 4px solid #111;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 48px;
+  box-sizing: border-box;
+  position: relative;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.12);
+  margin: 0 auto;
+
+
+}
+
+
+   
+
+.tabelacardapio {
+  width: min(760px, 100%);
+  margin: auto;
+  box-sizing: border-box;
+   border-left: 4px solid #111;
+  border-right: 4px solid #111;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.12);
+}
+
+.tabelacardapio table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+
+
+.contato {
+     font-family: Arial, Helvetica, sans-serif;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   min-height: 100vh;
+   text-align: center;
+}
+
+.central-div4{
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #f0f0f0; ;
+    flex-direction: column;
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.central-div4 h2{
+    font-size: 2.5rem;
+   margin-bottom: 20px;
+ color: #111;
+ text-align: center;
+}
+
+.central-div4 p{
+    max-width: 500px;
+    font-size: 1.1rem;
+    color: #333;
+    line-height: 1.6;
+ text-align: center;
+}
+
+.folhacontato{
+    width: min(760px,100%);
+  min-height: 100vh;
+  background: #f0f0f0;
+  border-left: 4px solid #111;
+  border-right: 4px solid #111;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 48px;
+  box-sizing: border-box;
+  position: relative;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.12);
+  margin: 0 auto;
+
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+@media (max-width: 768px) {
+    .navbar-brand {
+        font-size: 1.3rem;
+    }
+
+    .nav-link {
+        font-size: 0.9rem;
+        margin: 0 5px;
+    }
+
+    .folha,
+    .folhanos,
+    .folhacardapio,
+    .folhacontato {
+        padding: 50px 30px;
+    }
+
+    .central-div h2,
+    .central-div2 h2,
+    .central-div3 h2,
+    .central-div4 h2 {
+        font-size: 2rem;
+    }
+
+    .central-div p,
+    .central-div2 p,
+    .central-div3 p,
+    .central-div4 p {
+        font-size: 1rem;
+    }
+
+    form input {
+        min-width: 200px;
+    }
+}
+
+
+@media (max-width: 480px) {
+    .navbar-brand {
+        font-size: 1.1rem;
+        letter-spacing: 1px;
+    }
+
+    .nav-link {
+        font-size: 0.85rem;
+        margin: 0 3px;
+    }
+
+    #localizacao,
+    .nos,
+    .cardapio,
+    .contato {
+        min-height: auto;
+        padding: 30px 15px;
+    }
+
+    .folha,
+    .folhanos,
+    .folhacardapio,
+    .folhacontato {
+        padding: 30px 20px;
+        border: none;
+        box-shadow: none;
+    }
+
+    .central-div h2,
+    .central-div2 h2,
+    .central-div3 h2,
+    .central-div4 h2 {
+        font-size: 1.5rem;
+        margin-bottom: 15px;
+    }
+
+    .central-div p,
+    .central-div2 p,
+    .central-div3 p,
+    .central-div4 p {
+        font-size: 0.95rem;
+    }
+
+    .tabelacardapio table th,
+    .tabelacardapio table td {
+        padding: 8px;
+        font-size: 0.9rem;
+    }
+
+    form input {
+        min-width: 100%;
+    }
+
+    form button {
+        width: 100%;
+    }
+}
