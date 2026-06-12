@@ -4,8 +4,16 @@
     <link rel="stylesheet" href="site.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
    
-   
     <header id="topo">
+     <!-- Contador de Cliques -->
+     <div class="container-contador">
+       <p class="numero-contador-display" id="numero-contador">0</p>
+       <p class="label-contador">Cliques</p>
+       <div class="botoes-contador">
+         <button class="botao-contador botao-resetar" onclick="resetarContador()">Limpar</button>
+       </div>
+     </div>
+
      <nav class="navbar navbar-expand-lg bg-body-tertiary">
   <div class="container-fluid">
     <a class="navbar-brand" href="#">MADERO </a>
@@ -32,8 +40,8 @@
 </nav>
 </header>
 
-
 </head>
+
 <body>
 <main>
    <section id="localizacao">
@@ -44,8 +52,6 @@
 </div>
 </div>
 </section>
-
-
 
 <section id="nos">
 <div class="folhanos">
@@ -100,14 +106,11 @@
         <tr>
             <td>Refrigerante</td>
             <td>R$ 5,00</td>
-
-
-
-</table>
+        </tr>
+      </table>
 </div>
 </div>
 </section>
-
 
 <section id="contato">
     <div class="folhacontato">
@@ -121,43 +124,33 @@
         <input type="email" name="email" required>
          <button type="submit">Enviar</button>
        </form>
-       
-       
-       
-       
         </div>
     </div>
 </section>
 
 
-
-
-
-
-
-
-
-
+<section id="avaliacao">
+  <div class="container-avaliacao">
+    <h3>Avalie nosso site</h3>
+    <div class="estrelas" id="estrelas">
+      <span class="estrela" data-valor="1">★</span>
+      <span class="estrela" data-valor="2">★</span>
+      <span class="estrela" data-valor="3">★</span>
+      <span class="estrela" data-valor="4">★</span>
+      <span class="estrela" data-valor="5">★</span>
+    </div>
+    <p class="texto-avaliacao" id="texto-avaliacao">Clique nas estrelas para avaliar</p>
+    <p class="avaliacao-salva" id="avaliacao-salva"></p>
+  </div>
+</section>
 
 </main>
+
 <footer>
     <p>© 2024 Madero. Todos os direitos reservados.</p>
-
-
-
-
-
-
 </footer>
 
 
-
-
-
-
-
-
-
-   
+<script src="script.js"></script>
 </body>
 </html>
